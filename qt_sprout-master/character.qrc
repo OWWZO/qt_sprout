@@ -1,0 +1,74 @@
+<RCC>
+    <qresource prefix="/character">
+        <file>Walk.png</file>
+        <file>Idle.png</file>
+    </qresource>
+    <qresource prefix="/objects">
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Fence's copiar.png</file>
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/House.png</file>
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Interior.png</file>
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Maple Tree.png</file>
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Plates.png</file>
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Road copiar.png</file>
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Spring Crops.png</file>
+        <file>Farm RPG FREE 16x16 - Tiny Asset Pack/Objects/Sprite-0002.png</file>
+    </qresource>
+    <qresource prefix="/map">
+        <file>map6.tmj</file>
+        <file>map7.tmj</file>
+        <file>map8.tmj</file>
+    </qresource>
+    <qresource prefix="/tilesets">
+        <file>sprout/Basic_Furniture.png</file>
+        <file>sprout/Basic_Grass_Biom_things.png</file>
+        <file>sprout/Basic_Plants.png</file>
+        <file>sprout/Basic_tools_and_meterials.png</file>
+        <file>sprout/Chest.png</file>
+        <file>sprout/Egg_item.png</file>
+        <file>sprout/Free_Chicken_House.png</file>
+        <file>sprout/Grass.png</file>
+        <file>sprout/Paths.png</file>
+        <file>sprout/Simple_Milk_and_grass_item.png</file>
+        <file>sprout/Wood_Bridge.png</file>
+        <file>sprout/Sprout Lands - Sprites - premium pack/Tilesets/ground tiles/Old tiles/Grass.png</file>
+        <file>Basic_Grass_Biom_things.tsx</file>
+        <file>sprout/Tilled_Dirt_Wide_v2.png</file>
+        <file>tsx/Basic_Grass_Biom_things.tsx</file>
+        <file>tsx/Grass.tsx</file>
+        <file>tsx/Tilled_Dirt_Wide_v2.tsx</file>
+        <file>sprout/Farming Plants.png</file>
+        <file>tsx/Farming Plants.tsx</file>
+        <file>sprout/pixel-letters-7-8x14.png</file>
+        <file>sprout/pixelFont-7-8x14-sproutLands.ttf</file>
+        <file>sprout/Sprite sheet for Basic Pack.png</file>
+        <file>sprout/clockbackground.png</file>
+        <file>wav/On_the_Farm.mp3</file>
+        <file>sprout/cropnum.png</file>
+        <file>sprout/cropnum0.png</file>
+        <file>sprout/Fences.png</file>
+        <file>sprout/Grass_Hill_Tiles_Slopes v.2.png</file>
+        <file>sprout/Grass_tiles_v2.png</file>
+        <file>sprout/Mushrooms, Flowers, Stones.png</file>
+        <file>sprout/Trees, stumps and bushes.png</file>
+        <file>sprout/Water Objects.png</file>
+        <file>sprout/Water.png</file>
+        <file>sprout/Wooden_Bridge.png</file>
+    </qresource>
+    <qresource prefix="/ui">
+        <file>sprout/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png</file>
+        <file>itembar/itembar0.png</file>
+        <file>itembar/itembar1.png</file>
+        <file>itembar/itembar3.png</file>
+        <file>itembar/itembar4.png</file>
+        <file>itembar/itembar5.png</file>
+        <file>itembar/itembar2.png</file>
+    </qresource>
+    <qresource prefix="/characte">
+        <file>sprout/Sprout Lands - Sprites - premium pack/Characters/Premium Charakter Spritesheet.png</file>
+        <file>Premium Charakter Spritesheet.png</file>
+    </qresource>
+    <qresource prefix="/sounds">
+        <file>wav/On_the_Farm.mp3</file>
+        <file>wav/On_the_Farm.wav</file>
+    </qresource>
+</RCC>
