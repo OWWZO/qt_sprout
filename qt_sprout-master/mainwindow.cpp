@@ -255,7 +255,7 @@ void MainWindow::resizeEvent(QResizeEvent *event) {
 
 void MainWindow::updateWheatCountDisplay() {
     m_wheatCountLabel->setText(QString::number(m_wheatCount));
-    m_wheatCountLabel->adjustSize(); // 自动调整尺寸
+    m_wheatCountLabel->adjustSize();
 }
 
 bool MainWindow::eventFilter(QObject *watched, QEvent *event) {
