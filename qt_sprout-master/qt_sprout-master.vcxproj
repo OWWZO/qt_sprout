@@ -210,7 +210,6 @@
     <ClCompile Include="rpg.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="character.h" />
     <ClInclude Include="collisiondetector.h" />
     <QtMoc Include="itembar.h" />
     <QtMoc Include="mainwindow.h" />

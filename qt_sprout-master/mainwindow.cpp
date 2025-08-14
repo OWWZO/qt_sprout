@@ -105,7 +105,6 @@ MainWindow::MainWindow(QWidget *parent)
     loadCustomFont();
     loadBackground();
 
-    // == 创建时间标签 ==
 
 
 
@@ -290,7 +289,6 @@ bool MainWindow::eventFilter(QObject *watched, QEvent *event) {
     return QMainWindow::eventFilter(watched, event);
 }
 
-// ==================== 程序入口 ====================
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
 
